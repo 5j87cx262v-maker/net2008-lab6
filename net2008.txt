@@ -1,2 +1,3 @@
 This is my first file for NET2008 Lab 6
 Adding new content to my branch
+This is a new feature added in feature-branch
